@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Profile</title>
+  <style>
+    /* Dark theme background and text */
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #121212;
+      color: #e0e0e0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    .container {
+      background: #1e1e1e;
+      border-radius: 12px;
+      max-width: 600px;
+      width: 100%;
+      padding: 30px;
+      box-shadow: 0 0 15px rgba(0, 255, 255, 0.2);
+      text-align: center;
+    }
+
+    .profile-pic {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #00ffff;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      margin-bottom: 8px;
+      font-weight: 700;
+      font-size: 2.5rem;
+      color: #00ffff;
+    }
+
+    p.intro {
+      font-size: 1.1rem;
+      margin-bottom: 25px;
+      line-height: 1.5;
+      color: #ccc;
+    }
+
+    h2 {
+      margin-bottom: 15px;
+      color: #00ffff;
+      border-bottom: 2px solid #00ffff;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    ul.skills-list {
+      list-style: none;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+    }
+
+    ul.skills-list li {
+      background: #00ffff;
+      color: #121212;
+      font-weight: 600;
+      padding: 10px 20px;
+      border-radius: 20px;
+      box-shadow: 0 0 10px #00ffffaa;
+      transition: transform 0.2s;
+      cursor: default;
+    }
+
+    ul.skills-list li:hover {
+      transform: scale(1.1);
+      box-shadow: 0 0 20px #00ffffee;
+    }
+
+    @media (max-width: 480px) {
+      .container {
+        padding: 20px;
+      }
+      h1 {
+        font-size: 2rem;
+      }
+      .profile-pic {
+        width: 120px;
+        height: 120px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <img src="c:\Users\india\Pictures\rk\profile.jfif" alt="Profile Picture" class="profile-pic" />
+    <h1>Pruthviraj Ubale</h1>
+    <p class="intro">
+     I am a computer science student with a strong interest in technology and 
+     problem-solving. I enjoy learning about programming, software development,
+      and how computers work. Through my studies, I have gained knowledge in 
+      languages like Python, Java, and C++, and I am also exploring areas like
+       web development, data structures, and artificial intelligence. I love the challenge of writing code and building projects that can solve real-world problems. Being in this field allows me to be creative and think logically at the same time. 
+       I’m excited to continue learning and growing as a future developer or IT professional.
+      
+    </p>
+
+    <h2>Skills</h2>
+    <ul class="skills-list">
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JavaScript</li>
+      <li>React</li>
+      <li>Node.js</li>
+      <li>Python</li>
+      <li>Git</li>
+    </ul>
+  </div>
+</body>
+</html>
+
